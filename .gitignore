@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.o
+compile_commands.json
+.cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Personal notes (not part of the project)
+ROADMAP.md
